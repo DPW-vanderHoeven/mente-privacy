@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacybeleid — Mente</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    color: #1d1d1f;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f5f5f7; background: #000; }
+    a { color: #2997ff; }
+    .note { background: #1c1c1e; border-color: #3a3a3c; }
+    hr { border-color: #3a3a3c; }
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin-bottom: .25rem; }
+  h2 { font-size: 1.3rem; margin-top: 2.5rem; }
+  .meta { color: #6e6e73; font-size: .95rem; margin: 0 0 1.5rem; }
+  .note {
+    background: #fff7e6;
+    border: 1px solid #f0d58c;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    font-size: .95rem;
+    margin: 1.5rem 0;
+  }
+  code { background: rgba(128,128,128,.18); padding: .1em .35em; border-radius: 4px; font-size: .9em; }
+  hr { border: none; border-top: 1px solid #e5e5e7; margin: 2.5rem 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+
+<div class="note">
+  <strong>Conceptversie — laat dit juridisch nakijken vóór een publieke release.</strong> Inhoudelijk submit-klaar en gegrond op de werkelijke datastromen in de app. Te regelen: deze pagina op een publieke URL hosten en die URL in App Store Connect zetten.
+</div>
+
+<h1>Privacybeleid Mente</h1>
+<p class="meta">
+  Laatst bijgewerkt: 14 juni 2026<br>
+  Geldt voor: Mente voor iPhone, Apple Watch en Mac<br>
+  Verwerkingsverantwoordelijke: Daan van der Hoeven<br>
+  Contact: <a href="mailto:dpw.vanderhoeven.tech@gmail.com">dpw.vanderhoeven.tech@gmail.com</a>
+</p>
+
+<h2>In het kort</h2>
+<p>Mente is gebouwd rond één principe: <strong>jouw gegevens blijven van jou.</strong> Er is geen centrale Mente-server waar je profiel, je gesprekken of je gezondheidsgegevens worden bewaard. Je persoonlijke data leeft in <strong>jouw eigen privé-iCloud (CloudKit)</strong> en op je apparaat zelf. Wij hebben daar geen toegang toe.</p>
+<p>Een paar dingen verlaten je toestel alleen wanneer een functie dat echt nodig heeft — bijvoorbeeld gesproken audio van de Apple Watch die naar een spraak-naar-tekst-dienst gaat, of een vraag die je naar je eigen AI-model stuurt met je eigen sleutel. In al die gevallen geldt <strong>verwerk-en-verwijder</strong>: gegevens worden alleen gebruikt om je directe verzoek af te handelen en daarna niet bewaard of gelogd door Mente.</p>
+<p>We tonen <strong>geen advertenties</strong>, doen <strong>niet aan tracking</strong> en <strong>verkopen je gegevens niet</strong>.</p>
+
+<h2>1. Wie is verantwoordelijk</h2>
+<p>Mente wordt aangeboden door Daan van der Hoeven. Voor vragen over privacy kun je mailen naar <a href="mailto:dpw.vanderhoeven.tech@gmail.com">dpw.vanderhoeven.tech@gmail.com</a>.</p>
+
+<h2>2. Je account: Sign in with Apple — of helemaal geen account</h2>
+<p>Je kunt Mente op twee manieren gebruiken, allebei volwaardig.</p>
+<p><strong>Met Sign in with Apple.</strong> Je logt in met je Apple ID. Mente ontvangt een vast, app-specifiek gebruikers-ID en eenmalig je naam en e-mailadres als je die deelt. Je mag Apple's privé-relay-adres gebruiken; Mente ziet dan je echte adres niet. Deze gegevens staan in <strong>jouw eigen privé-iCloud</strong>, niet op een server van ons.</p>
+<p><strong>Zonder account ("Verder zonder account").</strong> Mente maakt lokaal een vaste, anonieme identiteit aan. Geen wachtwoord, geen account nodig; je gegevens synchroniseren nog steeds via je eigen privé-iCloud. Deze route is functioneel gelijkwaardig.</p>
+<p>In beide gevallen geldt: <strong>er is geen Mente-accountserver.</strong> We bewaren geen wachtwoorden en geen centrale ledenadministratie.</p>
+
+<h2>3. Waar je gegevens staan: jouw privé-CloudKit</h2>
+<p>Je profiel, instellingen en gespreksgeheugen staan in de <strong>privé-database van jouw iCloud (Apple CloudKit)</strong>, in de container <code>iCloud.tech.dpw.mente</code> — alleen voor jou toegankelijk. <strong>Mente heeft geen centrale kopie en geen toegang.</strong> Als iCloud niet beschikbaar is, werkt Mente verder met een lokale kopie op je apparaat.</p>
+
+<h2>4. Gegevens die op je toestel blijven</h2>
+<p><strong>Gezondheid &amp; fitness (Apple Health / HealthKit).</strong> Op de iPhone leest Mente <strong>alleen</strong> je gezondheidsgegevens — ze schrijft niets terug. Het gaat om workouts, hartslag, rusthartslag, HRV, loop-/wandelafstand, actieve energie, slaap en workout-routes, om je <strong>op het toestel</strong> een gebalanceerd trainingsadvies te geven. Op de <strong>Apple Watch</strong> kan Mente een afgeronde workout (hartslag, energie, duur, route) <strong>wél in Apple Health opslaan</strong>. Je gezondheidsgegevens worden niet naar Mente of een centrale server gestuurd of bewaard.</p>
+<p><strong>Locatie.</strong> Op de iPhone alleen om het weer van vandaag te tonen (eenmalig weerverzoek; locatie niet door Mente bewaard). Op de Watch tijdens hardlopen voor live afstand, tempo en route; die route gaat naar Apple Health, niet naar Mente.</p>
+<p><strong>Microfoon &amp; spraak op de iPhone.</strong> Spraak wordt op de iPhone naar tekst omgezet met Apple's spraakherkenning — waar mogelijk <strong>on-device</strong>, zodat je audio je toestel niet verlaat. Zonder on-device-model gebruikt Mente Apple's eigen spraakdienst (niet een Mente-server).</p>
+<p><strong>Foto's.</strong> Mente bewaart geen fotobibliotheek en synchroniseert geen foto's. Jij kiest wanneer je een foto maakt of selecteert (zie §5).</p>
+<p><strong>Agenda.</strong> Met toestemming leest Mente je agenda om afspraken te tonen en je dag te plannen; op verzoek voegt Mente een afspraak toe. Agenda-informatie wordt alleen gebruikt om je verzoek af te handelen en niet door Mente bewaard.</p>
+
+<h2>5. Gegevens die je toestel wél verlaten — en waarheen</h2>
+<p>In alle gevallen geldt <strong>verwerk-en-verwijder</strong>: gegevens worden alleen in real-time gebruikt om je verzoek af te handelen en daarna <strong>niet door Mente gelogd of bewaard</strong>.</p>
+<p><strong>Gesproken audio vanaf de Apple Watch → spraak-naar-tekst.</strong> De Watch heeft geen ingebouwde spraakherkenning. Audio die je op de Watch inspreekt gaat via het <strong>connected/orchestrator-pad</strong> naar een spraak-naar-tekst-dienst (ElevenLabs en/of Cloudflare) voor een Nederlands transcript.</p>
+<p><strong>Je vragen → je eigen AI-model (Bring Your Own Key).</strong> Met je eigen sleutel van <strong>Anthropic (Claude)</strong> of <strong>OpenAI</strong> gaat je gespreksinhoud <strong>rechtstreeks van je apparaat</strong> naar die aanbieder. Er zit geen Mente-server tussen; je sleutel staat in de Keychain, niet bij ons. Het betreft jouw eigen account bij die dienst.</p>
+<p><strong>Het ingebouwde Apple-pad blijft on-device.</strong> Standaard draait Mente's gesprek op <strong>Apple's on-device model (Apple Intelligence)</strong>: geen sleutel, geen netwerk, geen server.</p>
+<p><strong>Spraakuitvoer (tekst-naar-spraak).</strong> Met je eigen ElevenLabs-sleutel wordt de <strong>tekst</strong> van het antwoord naar ElevenLabs gestuurd voor audio; je opgenomen audio wordt hiervoor niet geüpload. Apple's ingebouwde stem werkt volledig op het toestel.</p>
+<p><strong>Foto's en agenda-context.</strong> Via het connected/orchestrator-pad kan gedeelde context naar de Mente-verwerkingsdienst worden meegestuurd om je vraag te beantwoorden. Foto's worden vóór verzending verkleind en gecomprimeerd, en niet door Mente opgeslagen of gelogd.</p>
+<p><strong>Weer.</strong> Je grove coördinaten gaan eenmalig naar een weerdienst (Open-Meteo) voor de actuele weersituatie; geen account, locatie niet bewaard.</p>
+
+<h2>6. Externe diensten (sub-verwerkers)</h2>
+<ul>
+  <li><strong>Apple iCloud / CloudKit</strong> — opslag van profiel en geheugen in jouw privé-iCloud.</li>
+  <li><strong>Apple spraakherkenning</strong> — spraak-naar-tekst op de iPhone (waar mogelijk on-device).</li>
+  <li><strong>ElevenLabs en/of Cloudflare</strong> — spraak-naar-tekst voor de Apple Watch; verwerk-en-verwijder.</li>
+  <li><strong>Anthropic / OpenAI</strong> — alleen met je eigen sleutel; rechtstreeks vanaf je apparaat, jouw eigen account.</li>
+  <li><strong>ElevenLabs</strong> — alleen met je eigen sleutel voor realistische spraak.</li>
+  <li><strong>Open-Meteo</strong> — weer (zonder account/sleutel).</li>
+  <li><strong>Wikimedia / Unsplash / Apple MapKit</strong> — plaats- en reisinformatie in Travel.</li>
+</ul>
+<p>Voor elk van deze diensten gelden hun eigen privacyverklaringen. Mente deelt alleen het minimum dat nodig is om de functie uit te voeren.</p>
+
+<h2>7. Wat we níét doen</h2>
+<ul>
+  <li>Geen advertenties.</li>
+  <li>Geen tracking, geen advertentie-identifiers (geen IDFA, geen ATT-tracking).</li>
+  <li>We verkopen je gegevens niet en delen ze niet met data-brokers.</li>
+  <li>Geen analytics-SDK's van derden in de app.</li>
+  <li>We bewaren of loggen geen audio, transcripten, prompts of foto's na het afhandelen van je verzoek.</li>
+</ul>
+
+<h2>8. Beveiliging</h2>
+<p>Sleutels en tokens staan in de <strong>Apple Keychain</strong>. Verkeer naar externe diensten gaat via TLS. Je persoonlijke gegevens staan in je eigen iCloud, beschermd door je Apple-account. We beperken risico's door zo min mogelijk te verzamelen en niets centraal te bewaren.</p>
+
+<h2>9. Bewaring en verwijdering</h2>
+<ul>
+  <li>Verwijder de app of wis Mente's gegevens om de lokale kopie te verwijderen.</li>
+  <li>Beheer of verwijder de Mente-data in je iCloud via je Apple-account.</li>
+  <li>Trek toestemmingen (gezondheid, locatie, microfoon, agenda, foto's) op elk moment in via de instellingen van je toestel.</li>
+  <li>Voor gegevens verwerkt via je eigen AI-aanbieder (BYO-sleutel) gelden de bewaar-/verwijderingsopties van die aanbieder.</li>
+</ul>
+
+<h2>10. Kinderen</h2>
+<p>Mente is niet gericht op kinderen en is bedoeld voor gebruikers van 17 jaar en ouder, omdat de app een open AI-assistent bevat. We verzamelen niet bewust gegevens van kinderen.</p>
+
+<h2>11. Jouw rechten</h2>
+<p>Afhankelijk van waar je woont heb je mogelijk rechten op inzage, correctie, verwijdering of overdraagbaarheid. Veel hiervan kun je zelf doen omdat je gegevens in je eigen iCloud en op je toestel staan en Mente niets centraal bewaart. Overige verzoeken: <a href="mailto:dpw.vanderhoeven.tech@gmail.com">dpw.vanderhoeven.tech@gmail.com</a>. In de EU/EER heb je ook het recht een klacht in te dienen bij je nationale privacytoezichthouder.</p>
+
+<h2>12. Wijzigingen in dit beleid</h2>
+<p>We kunnen dit beleid bijwerken. De datum bovenaan geeft de laatste wijziging aan. Belangrijke wijzigingen kondigen we in de app aan.</p>
+
+<h2>13. Contact</h2>
+<p>Vragen? Mail <a href="mailto:dpw.vanderhoeven.tech@gmail.com">dpw.vanderhoeven.tech@gmail.com</a>.</p>
+
+<hr>
+<p class="meta">© 2026 Daan van der Hoeven. Mente. Conceptversie — juridisch te reviewen vóór publieke release.</p>
+
+</body>
+</html>
